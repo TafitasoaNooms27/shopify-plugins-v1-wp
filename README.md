@@ -115,12 +115,3 @@ WPS inclut des fonctions PHP utilitaires pour vérifier, récupérer et afficher
 -   `get_the_product_id( $post )` retourne l'ID de produit d'une page donnée, tel que défini dans les métadonnées 'Product ID'. S'il n'y a pas d'ID de produit attaché à une page, retourne une chaîne vide.
 -   `the_product_id( $post )` affiche la valeur de retour de `get_the_product_id()`.
 
----
-
-**wp-shopify**
-
-http://funkhaus.us
-
-Version : 3.0
-
-Nécessite au moins WP 3.8
